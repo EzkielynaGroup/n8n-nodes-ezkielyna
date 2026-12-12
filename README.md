@@ -1,7 +1,7 @@
 # n8n-nodes-ezkielyna
 
 <!-- ezk:badges -->
-[![npm](https://img.shields.io/npm/v/n8n-nodes-ezkielyna?color=c2410c)](https://www.npmjs.com/package/n8n-nodes-ezkielyna) [![CI](https://github.com/EzkielynaGroup/n8n-nodes-ezkielyna/actions/workflows/ci.yml/badge.svg)](https://github.com/EzkielynaGroup/n8n-nodes-ezkielyna/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![npm](https://img.shields.io/npm/v/n8n-nodes-ezkielyna?color=c2410c)](https://www.npmjs.com/package/n8n-nodes-ezkielyna) [![CI](https://github.com/EzkielynaGroup/n8n-nodes-ezkielyna/actions/workflows/ci.yml/badge.svg)](https://github.com/EzkielynaGroup/n8n-nodes-ezkielyna/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Powered by Ezkielyna API](https://ezkielyna.store/badge/powered-by-ezkielyna.svg)](https://ezkielyna.store/)
 <!-- /ezk:badges -->
 
 n8n community nodes for the [Ezkielyna AI API](https://ezkielyna.store/?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-ezkielyna): chat with DeepSeek, GLM, Qwen, Kimi, Claude, GPT and other models, search the web, turn text into Indonesian speech, transcribe recordings and generate images, plus a chat model for the n8n **AI Agent**. One credential, one API key, pay from $0.5 with QRIS.
